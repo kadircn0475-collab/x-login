@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    background-color: white;
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    flex-wrap: wrap;
+
+
+}
+
+.sol-alan {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 100px;
+}
+
+
+.ana-logo {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.sağ-alan {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: -40px;
+    width: 792px;
+    flex-shrink: 0;
+    height: auto;
+    padding-left: 150px;
+
+}
+
+.metinler {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.word1 {
+    color: #000000;
+    font-size: 74px;
+    font-weight: 900;
+    width: 450px;
+    font-family: inherit;
+    margin: 48px 0;
+}
+
+.word2 {
+    color: #000000;
+    font-size: 31px;
+    font-weight: 900;
+}
+
+.buton-kutuları {
+    display: flex;
+    height: fit-content;
+    width: fit-content;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.logo {
+    height: 18px;
+    width: 18px;
+}
+
+.btn1 {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    background-color: white;
+    height: 40px;
+    width: 290px;
+    padding: 10px;
+    border-radius: 20px;
+    border-color: gray;
+    border: 1px solid #dadce0;
+
+}
+
+.btn1:hover {
+    background-color: #8fbedc;
+    color: rgb(0, 0, 0);
+    border-color: #8fbedc;
+    cursor: pointer;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    background-color: white;
+    height: 40px;
+    width: 290px;
+    padding: 10px;
+    border-radius: 20px;
+    border-color: gray;
+    border: 1px solid #dadce0;
+    color: #3c4043;
+
+
+}
+
+.btn:hover {
+    background-color: rgb(207, 217, 222);
+    color: rgb(0, 0, 0);
+    border-color: #dadce0;
+    cursor: pointer;
+}
+
+.veya {
+    color: #000000;
+    font-size: 15px;
+    text-align: center;
+}
+
+.hesap-oluştur {
+    background-color: #000000;
+    color: white;
+    padding: 5px;
+    height: 40px;
+    width: 290px;
+    border-radius: 20px;
+    border: none;
+}
+
+p {
+    color: #71767b;
+    margin: 5px;
+    font-size: 10px;
+    width: 300px;
+    margin-bottom: 40px;
+}
+
+.linkler {
+    color: #1d9bf0;
+}
+
+.alt-butonlar {
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.word3 {
+    color: #000000;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.giriş-yap {
+    background-color: transparent;
+    color: #000000;
+    padding: 5px;
+    height: 40px;
+    width: 290px;
+    border-radius: 20px;
+    border: 1px solid rgb(207, 217, 222);
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.giriş-yap:hover {
+    background-color: rgb(207, 217, 222);
+    color: rgb(0, 0, 0);
+    border-color: rgb(207, 217, 222);
+    cursor: pointer;
+
+}
+
+.grok1 {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    background-color: white;
+    height: 40px;
+    width: 290px;
+    padding: 10px;
+    border-radius: 20px;
+    border-color: gray;
+    border: 1px solid #dadce0;
+    color: #3c4043;
+    font-weight: bolder;
+
+}
+
+.grok1:hover {
+    background-color: rgb(207, 217, 222);
+    color: rgb(0, 0, 0);
+    border-color: rgb(207, 217, 222);
+    cursor: pointer;
+    font-weight: bolder;
+
+
+}
+
+
+footer {
+    color: #71767b;
+    position: relative;
+    top: 80px;
+
+}
+
+a {
+    text-decoration: none;
+    color: #71767b;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 2, 8px;
+}
+
+li {
+    font-size: 11px;
+    padding: 3px;
+    margin: 4px 0px;
+    padding: 0px 8px 0px 0px;
+}
+
+@media screen and (max-width: 1250px) and (min-width: 1001px) {
+    .sağ-alan {
+        width: 792px;
+        flex-shrink: 0;
+        margin-left: 100px;
+    }
+
+    .sol-alan {
+        flex: 1;
+        background-color: rgb(255, 255, 255);
+        max-width: 457px;
+    }
+}
+
+
+@media screen and (max-width: 1000px) {
+    .container {
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    .sağ-alan {
+        width: 100%;
+
+    }
+
+    .sol-alan {
+        width: 45px;
+        height: 57px;
+margin-left: 150px;
+        padding: 12px;
+
+    }
+}
+
